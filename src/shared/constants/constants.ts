@@ -1,0 +1,7 @@
+export const CITY_FILTER_DATA = ["Все города", "Москва", "Санкт-Петербург"];
+
+export const WORK_SCHEDULE = {
+  office: { label: "ОФИС", bg: "var(--color-ultra-light)", c: "dimmed" },
+  remote: { label: "МОЖНО УДАЛЁННО", bg: "indigo.7", c: "white" },
+  hybrid: { label: "ГИБРИД", bg: "black", c: "white" },
+} as const;
