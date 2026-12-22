@@ -5,6 +5,7 @@ import {
 } from "@reduxjs/toolkit";
 import type { Vacancies, VacanciesParams } from "./vacancy.type";
 import { getVacancies } from "./vacanciesApi";
+import { VACANCIES_SLICE_NAME } from "../../shared/constants/constants";
 
 type VacanciesState = {
   vacancies: Vacancies[];
@@ -29,7 +30,7 @@ const initialState: VacanciesState = {
 };
 
 export const fetchVacancies = createAsyncThunk(
-  "vacancies/fetchVacancies",
+  `${VACANCIES_SLICE_NAME}/fetchVacancies`,
   async function (params: VacanciesParams) {
     const data = await getVacancies(params);
     return data;

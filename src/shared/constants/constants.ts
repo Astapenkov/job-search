@@ -12,3 +12,5 @@ export const navItems = [
   { id: "1", label: "Вакансии FE" },
   { id: "2", label: "Обо мне", icon: UserIcon },
 ];
+
+export const VACANCIES_SLICE_NAME = "vacancies";
