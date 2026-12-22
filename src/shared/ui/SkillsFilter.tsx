@@ -7,7 +7,7 @@ import {
   Stack,
   Text,
 } from "@mantine/core";
-import type { SkillsFilterProps } from "../../../shared/type/type";
+import type { SkillsFilterProps } from "./SkillsFilter.type";
 
 export function SkillsFilter({
   nameBlock,
@@ -20,7 +20,7 @@ export function SkillsFilter({
   icon,
 }: SkillsFilterProps) {
   return (
-    <Card mt={24} bg="white" radius={12} p="lg">
+    <Card bg="white" radius={12} p="lg">
       <Stack gap="sm">
         <Text fw={600} fz={14}>
           {nameBlock}

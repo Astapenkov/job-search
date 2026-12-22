@@ -1,5 +1,5 @@
 import { Card, Select } from "@mantine/core";
-import type { CityFilterProps } from "../../../shared/type/type";
+import type { CityFilterProps } from "./CityFilter.type";
 
 export function CityFilter({
   placeholder,

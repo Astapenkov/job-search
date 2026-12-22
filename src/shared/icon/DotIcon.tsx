@@ -1,4 +1,4 @@
-export function DotIcon() {
+export function DotIcon({ color }: { color?: string }) {
   return (
     <svg
       width="6"
@@ -6,8 +6,9 @@ export function DotIcon() {
       viewBox="0 0 6 6"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      style={color ? { color } : undefined}
     >
-      <circle cx="3" cy="3" r="3" fill="#4263EB" />
+      <circle cx="3" cy="3" r="3" fill="currentColor" />
     </svg>
   );
 }

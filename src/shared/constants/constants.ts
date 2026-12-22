@@ -1,3 +1,5 @@
+import { UserIcon } from "../icon/UserIcon";
+
 export const CITY_FILTER_DATA = ["Все города", "Москва", "Санкт-Петербург"];
 
 export const WORK_SCHEDULE = {
@@ -5,3 +7,8 @@ export const WORK_SCHEDULE = {
   remote: { label: "МОЖНО УДАЛЁННО", bg: "indigo.7", c: "white" },
   hybrid: { label: "ГИБРИД", bg: "black", c: "white" },
 } as const;
+
+export const navItems = [
+  { id: "1", label: "Вакансии FE" },
+  { id: "2", label: "Обо мне", icon: UserIcon },
+];

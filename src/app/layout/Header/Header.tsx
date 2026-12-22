@@ -1,5 +1,5 @@
 import { Box, Button, Group, Image, Text } from "@mantine/core";
-import type { HeaderProps } from "../../../shared/type/type";
+import type { HeaderProps } from "./Header.type";
 
 export function Header({
   company,
@@ -12,10 +12,13 @@ export function Header({
   return (
     <Box
       component="header"
+      pos="sticky"
+      top={0}
       bg="white"
       h={60}
       px="lg"
       style={{
+        zIndex: 100,
         display: "grid",
         gridTemplateColumns: "1fr auto 1fr",
         alignItems: "center",
@@ -35,7 +38,7 @@ export function Header({
               variant="transparent"
               px={0}
               c={isActive ? "dark" : "dimmed"}
-              leftSection={item.icon}
+              leftSection={item.icon && <item.icon />}
               rightSection={
                 <Box style={{ opacity: isActive ? 1 : 0 }}>{dot}</Box>
               }

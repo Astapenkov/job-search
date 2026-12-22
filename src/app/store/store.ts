@@ -1,5 +1,5 @@
 import { configureStore } from "@reduxjs/toolkit";
-import vacanciesReducer from "../entities/vacancy/model/vacanciesSlice";
+import vacanciesReducer from "../../entities/vacancy/vacanciesSlice";
 
 export const store = configureStore({
   reducer: {

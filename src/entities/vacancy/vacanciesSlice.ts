@@ -3,8 +3,8 @@ import {
   createSlice,
   type PayloadAction,
 } from "@reduxjs/toolkit";
-import type { Vacancies, VacanciesParams } from "../../../shared/type/type";
-import { getVacancies } from "../../../shared/api/vacancies/vacancies";
+import type { Vacancies, VacanciesParams } from "./vacancy.type";
+import { getVacancies } from "./vacanciesApi";
 
 type VacanciesState = {
   vacancies: Vacancies[];

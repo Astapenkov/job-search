@@ -1,5 +1,5 @@
-import type { VacanciesParams, VacanciesResponse } from "../../type/type";
-import { apiBaseHttp } from "../api";
+import type { VacanciesParams, VacanciesResponse } from "./vacancy.type";
+import { apiBaseHttp } from "../../shared/api/api";
 
 export async function getVacancies(params: VacanciesParams = {}) {
   const searchParams: Record<string, string | number> = {};

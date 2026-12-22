@@ -1,5 +1,5 @@
 import { Button, Group, Input } from "@mantine/core";
-import type { SearchBarProps } from "../type/type";
+import type { SearchBarProps } from "./SearchBar.type";
 
 export function SearchBar({
   iconInput,

@@ -12,7 +12,7 @@ export function SearchIcon() {
         stroke-width="2"
         stroke-linecap="round"
         stroke-linejoin="round"
-        stroke="#0F0F10"
+        stroke="currentColor"
         stroke-opacity="0.3"
       />
     </svg>

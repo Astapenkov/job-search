@@ -1,5 +1,5 @@
 import { Card, Group, Stack, Title, Text, Badge } from "@mantine/core";
-import type { VacanciesCardProps } from "../../../shared/type/type";
+import type { VacanciesCardProps } from "./VacanciesCard.type";
 import { WORK_SCHEDULE } from "../../../shared/constants/constants";
 
 export function VacanciesCard({

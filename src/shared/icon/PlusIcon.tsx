@@ -12,7 +12,7 @@ export function PlusIcon() {
         stroke-width="2"
         stroke-linecap="round"
         stroke-linejoin="round"
-        stroke="white"
+        stroke="currentColor"
       />
     </svg>
   );
