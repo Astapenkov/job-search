@@ -1,4 +1,4 @@
-import { Button, Loader, Text } from "@mantine/core";
+import { Button, Center, Loader, Text } from "@mantine/core";
 import { VacanciesCard } from "./VacanciesCard";
 import type { VacanciesListProps } from "./VacanciesList.type";
 
@@ -8,9 +8,17 @@ export function VacanciesList({
   error,
 }: VacanciesListProps) {
   if (loading) {
-    return <Loader />;
+    return (
+      <Center mt={50}>
+        <Loader />
+      </Center>
+    );
   } else if (error) {
-    return <Text c="red">Произошла ошибка загрузки</Text>;
+    return (
+      <Text ta="center" c="red">
+        Произошла ошибка загрузки
+      </Text>
+    );
   } else {
     return vacancies.map((v) => (
       <VacanciesCard
